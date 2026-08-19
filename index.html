@@ -9,7 +9,6 @@
     html { scroll-behavior: smooth; }
     body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f7fa; color: #222; line-height: 1.7; }
 
-    /* NAVBAR */
     nav {
       position: fixed; top: 0; left: 0; right: 0;
       background: #1a1a2e; z-index: 999;
@@ -20,9 +19,8 @@
     .nav-logo { color: #e94560; font-size: 1.3rem; font-weight: 700; letter-spacing: 1px; }
     .nav-links { display: flex; gap: 28px; list-style: none; }
     .nav-links a { color: #ccc; text-decoration: none; font-size: 0.92rem; transition: color 0.3s; }
-    .nav-links a:hover { color: #e94560; }
+    .nav-links a:hover, .nav-links a.active { color: #e94560; }
 
-    /* SECTIONS */
     section { min-height: 100vh; padding: 100px 10% 60px; }
     #home, #projects, #contact { background: #f5f7fa; }
     #about, #skills, #resume { background: #ffffff; }
@@ -38,7 +36,6 @@
     }
     .section-subtitle { color: #777; margin-bottom: 40px; font-size: 1rem; }
 
-    /* HOME */
     #home {
       background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
       display: flex; align-items: center; padding: 0 10%;
@@ -65,7 +62,6 @@
     }
     .btn-outline:hover { background: #e94560; color: #fff; }
 
-    /* ABOUT */
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
     .about-text p { color: #444; margin-bottom: 16px; font-size: 1rem; }
     .edu-card {
@@ -84,7 +80,6 @@
     .strengths li:last-child { border-bottom: none; }
     .strengths li::before { content: '▸'; color: #e94560; position: absolute; left: 0; }
 
-    /* SKILLS */
     .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
     .skill-card {
       background: #f5f7fa; border-radius: 10px; padding: 28px 24px;
@@ -103,7 +98,6 @@
     .skill-list li:last-child { border-bottom: none; }
     .skill-list li::before { content: '◆'; color: #e94560; font-size: 0.5rem; flex-shrink: 0; }
 
-    /* PROJECTS */
     .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
     .project-card {
       background: #fff; border-radius: 12px; padding: 28px;
@@ -133,14 +127,7 @@
       padding: 4px 12px; border-radius: 4px; transition: background 0.2s, color 0.2s;
     }
     .project-link:hover { background: #e94560; color: #fff; }
-    .badge {
-      display: inline-block;
-      background: linear-gradient(90deg, #f7971e, #ffd200);
-      color: #7a4800; font-size: 0.72rem; font-weight: 700;
-      padding: 2px 8px; border-radius: 10px; margin-left: 6px; vertical-align: middle;
-    }
 
-    /* RESUME */
     .resume-download-box {
       background: linear-gradient(135deg, #1a1a2e, #0f3460);
       border-radius: 12px; padding: 32px 36px;
@@ -168,7 +155,6 @@
     .resume-detail p { color: #666; font-size: 0.85rem; line-height: 1.6; }
     .resume-detail ul { margin: 6px 0 0 16px; color: #666; font-size: 0.85rem; line-height: 1.8; }
 
-    /* CONTACT */
     #contact {
       background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
     }
@@ -188,11 +174,9 @@
     .contact-info span, .contact-info a { color: #e8eaf0; font-size: 0.95rem; text-decoration: none; }
     .contact-info a:hover { text-decoration: underline; }
 
-    /* FOOTER */
     footer { background: #0d0d1a; color: #555; text-align: center; padding: 24px; font-size: 0.82rem; }
     footer span { color: #e94560; }
 
-    /* SCROLL TOP */
     .scroll-top {
       position: fixed; bottom: 30px; right: 30px;
       width: 44px; height: 44px; background: #e94560; color: #fff;
@@ -204,7 +188,6 @@
     .scroll-top:hover { background: #c73652; transform: translateY(-3px); }
     .scroll-top.show { display: flex; }
 
-    /* RESPONSIVE */
     @media (max-width: 960px) {
       .about-grid, .skills-grid, .projects-grid, .contact-grid { grid-template-columns: 1fr; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
@@ -224,7 +207,6 @@
 </head>
 <body>
 
-<!-- NAVBAR -->
 <nav>
   <div class="nav-logo">WJ.</div>
   <ul class="nav-links">
@@ -237,30 +219,28 @@
   </ul>
 </nav>
 
-<!-- ========== 1. HOME ========== -->
 <section id="home">
   <div class="home-content">
     <p class="home-greeting">👋 Hello, I'm</p>
     <h1 class="home-name">Wenjie <span>Yang</span></h1>
-   <p class="home-statement">
-  Aspiring <strong style="color:#fff;">Big Data Analyst / Software Engineer</strong> —
-  bridging a Software Engineering foundation with Data Science expertise
-  to deliver actionable, business-driven insights.
-</p>
+    <p class="home-statement">
+      Aspiring <strong style="color:#fff;">Big Data Analyst / Software Engineer</strong> —
+      bridging a Software Engineering foundation with Data Science expertise
+      to deliver actionable, business-driven insights.
+    </p>
     <div class="tags">
-  <span class="tag">🤖 Machine Learning</span>
-  <span class="tag">🗄️ Database Management</span>
-  <span class="tag">💻 Software Development</span>
-  <span class="tag">🌐 Big Data Analytics</span>
-  <span class="tag">🧠 Artificial Intelligence</span>
-  <span class="tag">👁️ Computer Vision</span>
-</div>
+      <span class="tag">🤖 Machine Learning</span>
+      <span class="tag">🗄️ Database Management</span>
+      <span class="tag">💻 Software Development</span>
+      <span class="tag">🌐 Big Data Analytics</span>
+      <span class="tag">🧠 Artificial Intelligence</span>
+      <span class="tag">👁️ Computer Vision</span>
+    </div>
     <a href="#projects" class="btn">View My Projects</a>
     <a href="#contact" class="btn btn-outline">Get In Touch</a>
   </div>
 </section>
 
-<!-- ========== 2. ABOUT ========== -->
 <section id="about">
   <h2 class="section-title">About Me</h2>
   <p class="section-subtitle">Who I am &amp; where I come from</p>
@@ -279,8 +259,8 @@
         into clear, actionable stories.
       </p>
       <p>
-        I am actively seeking <strong>Big Data Analyst or Software Engineer</strong> 
-        roles where I can apply both my engineering background and data science 
+        I am actively seeking <strong>Big Data Analyst or Software Engineer</strong>
+        roles where I can apply both my engineering background and data science
         knowledge to create real-world impact.
       </p>
       <p>
@@ -320,24 +300,23 @@
   </div>
 </section>
 
-<!-- ========== 3. SKILLS ========== -->
 <section id="skills">
   <h2 class="section-title">Skills</h2>
   <p class="section-subtitle">Technical &amp; business capabilities I bring to the table</p>
   <div class="skills-grid">
     <div class="skill-card">
-  <h3>⚙️ Technical Skills</h3>
-  <ul class="skill-list">
-    <li>Python / Java / C Programming</li>
-    <li>Database Management</li>
-    <li>Front-end &amp; Back-end Development</li>
-    <li>Machine Learning Algorithms</li>
-    <li>Data Mining</li>
-    <li>Statistical Analysis</li>
-    <li>Adobe Photoshop</li>
-    <li>Big Data Analytics</li>
-  </ul>
-</div>
+      <h3>⚙️ Technical Skills</h3>
+      <ul class="skill-list">
+        <li>Python / Java / C Programming</li>
+        <li>Database Management</li>
+        <li>Front-end &amp; Back-end Development</li>
+        <li>Machine Learning Algorithms</li>
+        <li>Data Mining</li>
+        <li>Statistical Analysis</li>
+        <li>Adobe Photoshop</li>
+        <li>Big Data Analytics</li>
+      </ul>
+    </div>
     <div class="skill-card">
       <h3>💼 Business Skills</h3>
       <ul class="skill-list">
@@ -351,92 +330,87 @@
       </ul>
     </div>
     <div class="skill-card">
-  <h3>🛠️ Tools &amp; Platforms</h3>
-  <ul class="skill-list">
-    <li>Adobe Photoshop</li>
-    <li>IDEA / VS Code</li>
-    <li>MySQL</li>
-    <li>Weka / KNIME</li>
-    <li>Postman</li>
-    <li>Jupyter Notebook</li>
-    <li>Microsoft Office Suite</li>
-  </ul>
-</div>
+      <h3>🛠️ Tools &amp; Platforms</h3>
+      <ul class="skill-list">
+        <li>Adobe Photoshop</li>
+        <li>IDEA / VS Code</li>
+        <li>MySQL</li>
+        <li>Weka / KNIME</li>
+        <li>Postman</li>
+        <li>Jupyter Notebook</li>
+        <li>Microsoft Office Suite</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<!-- ========== 4. PROJECTS ========== -->
 <section id="projects">
   <h2 class="section-title">Projects</h2>
   <p class="section-subtitle">Selected work — showcasing problem-solving, data thinking &amp; technical delivery</p>
   <div class="projects-grid">
 
-    <!-- Project 1 -->
-    <!-- Project 1 -->
-<div class="project-card">
-  <div class="project-header">
-    <span class="project-title">🏭 Spare Parts Warehouse Management System</span>
-    <span class="project-time">2025 – 2026</span>
-  </div>
-  <hr class="project-divider"/>
-  <div class="project-field">
-    <span class="project-label">Problem</span>
-    <span class="project-value">Built a spare parts warehouse management system for a company in Shaanxi to digitize and streamline inventory tracking, parts in/out management, and stock querying.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">Data</span>
-    <span class="project-value">Real company warehouse data including spare parts records, inventory levels, and transaction logs stored and managed via MySQL database.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">Approach</span>
-    <span class="project-value">Independently designed and developed the full-stack system using SpringBoot (back-end), Vue.js (front-end), and MySQL (database), covering inventory management, parts tracking, and user permission control.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">Outcome</span>
-    <span class="project-value">Successfully deployed and currently in active use at a company in Shaanxi, China. The system replaced manual management and significantly improved warehouse operation efficiency.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">My Role</span>
-    <span class="project-value"><strong>Individual project</strong> — solely responsible for requirements analysis, system architecture design, full-stack development, and deployment.</span>
-  </div>
-  <div class="project-links">
-    <a href="https://github.com/ywj666666-bit/warehouse-management.git" target="_blank" class="project-link">🔗 View Code</a>
-  </div>
-</div>
-
-    <!-- Project 2 -->
     <div class="project-card">
-  <div class="project-header">
-    <span class="project-title">🚗 Driver Fatigue Detection System</span>
-    <span class="project-time">2026</span>
-  </div>
-  <hr class="project-divider"/>
-  <div class="project-field">
-    <span class="project-label">Problem</span>
-    <span class="project-value">Fatigue driving is one of the leading causes of traffic accidents. This project aims to detect driver fatigue in real time using a camera and automatically trigger an alert to improve road safety.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">Data</span>
-    <span class="project-value">Real-time facial video stream captured via webcam, analyzing key facial landmarks including eye openness, blink frequency, and head pose to assess fatigue level.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">Approach</span>
-    <span class="project-value">Developed a computer vision-based fatigue detection system using Python and OpenCV. Applied facial landmark detection to monitor eye aspect ratio (EAR) and head tilt in real time. Integrated an automatic alarm trigger when fatigue indicators exceed defined thresholds.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">Outcome</span>
-    <span class="project-value">Successfully delivered a fully functional real-time fatigue driving detection system capable of accurately identifying drowsy behavior and triggering instant audio alerts to warn the driver.</span>
-  </div>
-  <div class="project-field">
-    <span class="project-label">My Role</span>
-    <span class="project-value"><strong>Individual project</strong> — solely responsible for system design, computer vision algorithm development, and full implementation.</span>
-  </div>
-  <div class="project-links">
-  <a href="https://github.com/ywj666666-bit/fatigue-driving-detection.git" target="_blank" class="project-link">🔗 View Code</a>
-  </div>
-</div>
+      <div class="project-header">
+        <span class="project-title">🏭 Spare Parts Warehouse Management System</span>
+        <span class="project-time">2025 – 2026</span>
+      </div>
+      <hr class="project-divider"/>
+      <div class="project-field">
+        <span class="project-label">Problem</span>
+        <span class="project-value">Built a spare parts warehouse management system for a company in Shaanxi to digitize and streamline inventory tracking, parts in/out management, and stock querying.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">Data</span>
+        <span class="project-value">Real company warehouse data including spare parts records, inventory levels, and transaction logs stored and managed via MySQL database.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">Approach</span>
+        <span class="project-value">Independently designed and developed the full-stack system using SpringBoot (back-end), Vue.js (front-end), and MySQL (database), covering inventory management, parts tracking, and user permission control.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">Outcome</span>
+        <span class="project-value">Successfully deployed and currently in active use at a company in Shaanxi, China. The system replaced manual management and significantly improved warehouse operation efficiency.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">My Role</span>
+        <span class="project-value"><strong>Individual project</strong> — solely responsible for requirements analysis, system architecture design, full-stack development, and deployment.</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/ywj666666-bit/warehouse-management" target="_blank" class="project-link">🔗 View Code</a>
+      </div>
+    </div>
 
-    <!-- Project 3 -->
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-title">🚗 Driver Fatigue Detection System</span>
+        <span class="project-time">2026</span>
+      </div>
+      <hr class="project-divider"/>
+      <div class="project-field">
+        <span class="project-label">Problem</span>
+        <span class="project-value">Fatigue driving is one of the leading causes of traffic accidents. This project aims to detect driver fatigue in real time using a camera and automatically trigger an alert to improve road safety.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">Data</span>
+        <span class="project-value">Real-time facial video stream captured via webcam, analyzing key facial landmarks including eye openness, blink frequency, and head pose to assess fatigue level.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">Approach</span>
+        <span class="project-value">Developed a computer vision-based fatigue detection system using Python and OpenCV. Applied facial landmark detection to monitor eye aspect ratio (EAR) and head tilt in real time. Integrated an automatic alarm trigger when fatigue indicators exceed defined thresholds.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">Outcome</span>
+        <span class="project-value">Successfully delivered a fully functional real-time fatigue driving detection system capable of accurately identifying drowsy behavior and triggering instant audio alerts to warn the driver.</span>
+      </div>
+      <div class="project-field">
+        <span class="project-label">My Role</span>
+        <span class="project-value"><strong>Individual project</strong> — solely responsible for system design, computer vision algorithm development, and full implementation.</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/ywj666666-bit/fatigue-driving-detection" target="_blank" class="project-link">🔗 View Code</a>
+      </div>
+    </div>
+
     <div class="project-card">
       <div class="project-header">
         <span class="project-title">🍔 Food Delivery Ordering Platform</span>
@@ -448,27 +422,26 @@
         <span class="project-value">Built a campus food ordering and delivery management platform to improve ordering efficiency and restaurant-to-customer interaction.</span>
       </div>
       <div class="project-field">
-  <span class="project-label">Data</span>
-  <span class="project-value">Collected food delivery order records and conducted surveys on student ordering habits within the campus to guide system design.</span>
-</div>
+        <span class="project-label">Data</span>
+        <span class="project-value">Collected food delivery order records and conducted surveys on student ordering habits within the campus to guide system design.</span>
+      </div>
       <div class="project-field">
         <span class="project-label">Approach</span>
         <span class="project-value">Independently designed system architecture and implemented core functionalities including ordering flow, menu management, and user interfaces using Java and MySQL.</span>
       </div>
       <div class="project-field">
-  <span class="project-label">Outcome</span>
-  <span class="project-value">Delivered a fully functional food delivery application compatible with both PC and mobile devices, supporting end-to-end ordering and delivery management.</span>
-</div>
+        <span class="project-label">Outcome</span>
+        <span class="project-value">Delivered a fully functional food delivery application compatible with both PC and mobile devices, supporting end-to-end ordering and delivery management.</span>
+      </div>
       <div class="project-field">
         <span class="project-label">My Role</span>
         <span class="project-value"><strong>Individual project</strong> — led system architecture planning and core feature implementation.</span>
       </div>
       <div class="project-links">
-  <a href="https://github.com/ywj666666-bit/food-delivery-ordering.git" target="_blank" class="project-link">🔗 View Code</a>
-</div>
+        <a href="https://github.com/ywj666666-bit/food-delivery-ordering" target="_blank" class="project-link">🔗 View Code</a>
+      </div>
     </div>
 
-    <!-- Project 4 -->
     <div class="project-card">
       <div class="project-header">
         <span class="project-title">🏍️ Motorcycle Classification Website</span>
@@ -496,14 +469,13 @@
         <span class="project-value"><strong>Individual project</strong> — solely responsible for design, development, and deployment.</span>
       </div>
       <div class="project-links">
-       <a href="https://github.com/ywj666666-bit/moto.git" target="_blank" class="project-link">🔗 View Demo</a>
+        <a href="https://github.com/ywj666666-bit/moto" target="_blank" class="project-link">🔗 View Demo</a>
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- ========== 5. RESUME ========== -->
 <section id="resume">
   <h2 class="section-title">Resume / CV</h2>
   <p class="section-subtitle">My professional background at a glance</p>
@@ -513,12 +485,11 @@
       <h3>📄 Full Resume Available</h3>
       <p>Download my complete resume for a full overview of my experience and qualifications.</p>
     </div>
-    <a href="resume.pdf" download="Yang Wenjie_Resume.pdf" class="btn btn-primary">⬇ Download PDF</a>
+    <a href="resume.pdf" download="Yang Wenjie_Resume.pdf" class="btn">⬇ Download PDF</a>
   </div>
 
   <div class="resume-section">
 
-    <!-- Education -->
     <div class="resume-block">
       <div class="resume-block-title">🎓 Education</div>
       <div class="resume-item">
@@ -539,36 +510,54 @@
       </div>
     </div>
 
-    <!-- Work Experience -->
     <div class="resume-block">
       <div class="resume-block-title">💼 Work Experience</div>
+
       <div class="resume-item">
-        <span class="resume-date">Jul – Aug 2023</span>
+        <span class="resume-date">May 2026 – Jul 2026</span>
         <div class="resume-detail">
-          <h4>Industrial Automation Programming Intern</h4>
-          <div class="org">Shaanxi Xidiantong Zhongdian Electric Co., Ltd.</div>
+          <h4>Data Analytics Intern</h4>
+          <div class="org">PricewaterhouseCoopers (PwC)</div>
           <ul>
-            <li>Participated in industrial automation programming tasks</li>
-            <li>Assisted in optimizing programming workflows</li>
-            <li>Gained hands-on operational experience in automation systems</li>
+            <li>Participated in the 0-to-1 development of a data collection and analytics platform for a diversified group company, supporting the digitalization, standardization, and visualization of financial and operational data.</li>
+            <li>Conducted requirements analysis by identifying data-management needs and defining core data objects, including financial statements, accounts receivable aging, cash-flow records, and asset ledgers.</li>
+            <li>Contributed to future-state data-management process and data-collection design, helping consolidate data from multiple systems and offline ledgers into a unified platform.</li>
+            <li>Designed system prototypes and reporting layouts; supported data-warehouse structure design and BI visualization solutions for analytical reporting.</li>
+            <li>Collected, pre-processed, and cleaned opening data to ensure data completeness and quality for system go-live.</li>
+            <li>Supported overall project progress management and coordinated with client Finance and IT teams, as well as internal project members, to facilitate development, testing, training, and delivery.</li>
           </ul>
         </div>
       </div>
+
       <div class="resume-item">
-        <span class="resume-date">Dec 2022 – Jan 2023</span>
+        <span class="resume-date">Jun 2025 – Aug 2025</span>
         <div class="resume-detail">
-          <h4>Business Support Intern</h4>
+          <h4>Technology Department Intern</h4>
           <div class="org">Shaanxi Xidiantong Zhongdian Electric Co., Ltd.</div>
           <ul>
-            <li>Familiarized with core business logic and operational workflows</li>
-            <li>Collected and analyzed market data to identify customer needs</li>
-            <li>Supported optimization of communication strategies based on data insights</li>
+            <li>Independently led the end-to-end design and development of a Warehouse Management System (WMS), migrating inventory records from manual ledgers to a structured digital management system.</li>
+            <li>Designed and optimized core database tables for inventory, suppliers, and inbound/outbound records; developed SQL queries and stored procedures.</li>
+            <li>Completed both front-end and back-end development, delivering key modules for inbound processing, outbound processing, inventory queries, and low-stock alerts.</li>
+            <li>Analyzed inventory turnover and inbound/outbound trends using Excel, providing management with data support for monitoring warehouse operations.</li>
+            <li>Built an inventory dashboard visualizing total inventory, low-stock materials, and inbound/outbound trends to improve data readability.</li>
+            <li>Prepared requirement specifications, user manuals, and a data dictionary; standardized data definitions and operating procedures and delivered user training to employees.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="resume-item">
+        <span class="resume-date">Jan 2024 – Feb 2024</span>
+        <div class="resume-detail">
+          <h4>Production Planning &amp; Scheduling Management Intern</h4>
+          <div class="org">Xidian Baoji Electric Co., Ltd.</div>
+          <ul>
+            <li>Learned the business processes and overall framework of the enterprise production planning management system.</li>
+            <li>Developed an understanding of how data flows through production planning, scheduling, and intelligent manufacturing processes in real-world manufacturing environments.</li>
           </ul>
         </div>
       </div>
     </div>
 
-    <!-- Awards -->
     <div class="resume-block">
       <div class="resume-block-title">🏆 Awards &amp; Certifications</div>
       <div class="resume-item">
@@ -597,31 +586,28 @@
   </div>
 </section>
 
-<!-- ========== 6. CONTACT ========== -->
 <section id="contact">
   <h2 class="section-title">Contact</h2>
   <p class="section-subtitle">Feel free to reach out — I'm open to opportunities!</p>
   <div class="contact-grid">
-    <a class="contact-item">
+    <a class="contact-item" href="mailto:13759762967@163.com">
       <div class="contact-icon">📧</div>
       <div class="contact-info">
         <span class="label">Email</span>
-        <span>wenjieyang2@ln.hk
-        </span>
+        <span>13759762967@163.com</span>
       </div>
     </a>
-    <a class="contact-item" href="https://github.com/" target="_blank">
+    <a class="contact-item" href="https://github.com/ywj666666-bit" target="_blank">
       <div class="contact-icon">🐙</div>
       <div class="contact-info">
         <span class="label">GitHub</span>
-        <span>https://github.com/ywj666666-bit</span>
+        <span>github.com/ywj666666-bit</span>
       </div>
     </a>
-    <a class="contact-item"  target="_blank">
+    <a class="contact-item" href="tel:+8613759762967">
       <div class="contact-icon">💼</div>
       <div class="contact-info">
-        <span class="label">phone number
-        </span>
+        <span class="label">Phone Number</span>
         <span>+86 13759762967 or +852 52172907</span>
       </div>
     </a>
@@ -635,16 +621,13 @@
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <p>© 2025 <span>Wenjie Yang</span> · Designed &amp; Built with ❤️ · Data Science Portfolio</p>
+  <p>© 2026 <span>Wenjie Yang</span> · Designed &amp; Built with ❤️ · Data Science Portfolio</p>
 </footer>
 
-<!-- SCROLL TO TOP BUTTON -->
 <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <script>
-  // Scroll to top button
   window.addEventListener('scroll', function() {
     const btn = document.getElementById('scrollTop');
     if (window.scrollY > 400) {
@@ -654,17 +637,19 @@
     }
   });
 
-  // Active nav link highlight
   const sections = document.querySelectorAll('section');
   const navLinks = document.querySelectorAll('.nav-links a');
+
   window.addEventListener('scroll', function() {
     let current = '';
+
     sections.forEach(section => {
       const sectionTop = section.offsetTop - 80;
       if (window.scrollY >= sectionTop) {
         current = section.getAttribute('id');
       }
     });
+
     navLinks.forEach(link => {
       link.classList.remove('active');
       if (link.getAttribute('href') === '#' + current) {
